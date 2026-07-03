@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Gastronomy | Clares' Hotel</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&amp;family=Manrope:wght@400;600&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary": "#775a19",
+                        "surface": "#fbf9f8",
+                        "outline": "#75777e",
+                        "primary-fixed": "#d6e3ff",
+                        "on-tertiary-container": "#848480",
+                        "surface-dim": "#dbd9d9",
+                        "on-tertiary": "#ffffff",
+                        "secondary-fixed-dim": "#e9c176",
+                        "error": "#ba1a1a",
+                        "error-container": "#ffdad6",
+                        "on-secondary": "#ffffff",
+                        "on-background": "#1b1c1c",
+                        "background": "#fbf9f8",
+                        "on-tertiary-fixed-variant": "#474744",
+                        "on-secondary-container": "#785a1a",
+                        "on-secondary-fixed": "#261900",
+                        "surface-tint": "#515f78",
+                        "on-error": "#ffffff",
+                        "outline-variant": "#c5c6cd",
+                        "on-secondary-fixed-variant": "#5d4201",
+                        "surface-variant": "#e4e2e2",
+                        "on-primary-fixed-variant": "#39475f",
+                        "surface-container-high": "#eae8e7",
+                        "tertiary-fixed": "#e4e2dd",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-container": "#0d1c32",
+                        "surface-container-highest": "#e4e2e2",
+                        "on-surface": "#1b1c1c",
+                        "inverse-on-surface": "#f2f0f0",
+                        "tertiary": "#000000",
+                        "on-surface-variant": "#44474d",
+                        "on-primary-container": "#76849f",
+                        "primary": "#000000",
+                        "surface-container-low": "#f5f3f3",
+                        "tertiary-container": "#1b1c19",
+                        "secondary-fixed": "#ffdea5",
+                        "inverse-surface": "#303030",
+                        "secondary-container": "#fed488",
+                        "inverse-primary": "#b9c7e4",
+                        "surface-bright": "#fbf9f8",
+                        "surface-container": "#efeded",
+                        "on-primary": "#ffffff",
+                        "primary-fixed-dim": "#b9c7e4",
+                        "on-error-container": "#93000a",
+                        "tertiary-fixed-dim": "#c8c6c2",
+                        "on-primary-fixed": "#0d1c32",
+                        "on-tertiary-fixed": "#1b1c19"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "section-padding-desktop": "120px",
+                        "base": "8px",
+                        "section-padding-mobile": "64px",
+                        "gutter": "24px",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Manrope"],
+                        "headline-sm": ["Playfair Display"],
+                        "label-caps": ["Manrope"],
+                        "headline-md": ["Playfair Display"],
+                        "display-lg": ["Playfair Display"],
+                        "body-lg": ["Manrope"],
+                        "display-lg-mobile": ["Playfair Display"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "headline-sm": ["24px", { "lineHeight": "1.4", "fontWeight": "500" }],
+                        "label-caps": ["12px", { "lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "600" }],
+                        "headline-md": ["32px", { "lineHeight": "1.3", "fontWeight": "500" }],
+                        "display-lg": ["64px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "display-lg-mobile": ["40px", { "lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600" }]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .perspective-slant {
+            transform: perspective(1000px) rotateY(-5deg) rotateX(2deg);
+            transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .perspective-slant:hover {
+            transform: perspective(1000px) rotateY(0deg) rotateX(0deg);
+        }
+
+        .signature-line {
+            width: 40px;
+            height: 1px;
+            background-color: #775a19;
+            /* Gold */
+            margin-bottom: 16px;
+        }
+
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+
+
+
+
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary": "#000000",
+                        "secondary": "#775a19", // Gold
+                        "accent-navy": "#0d1c32", // Deep Navy
+                        "surface": "#fbf9f8", // Ivory/Off-white
+                        "on-surface": "#1b1c1c",
+                        "outline-variant": "#c5c6cd",
+                        "surface-container": "#efeded",
+                        "tertiary-container": "#1b1c19"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "section-padding-desktop": "120px",
+                        "base": "8px",
+                        "section-padding-mobile": "64px",
+                        "gutter": "24px",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "body": ["Manrope", "sans-serif"],
+                        "display": ["Playfair Display", "serif"]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .signature-line {
+            width: 40px;
+            height: 1px;
+            background-color: #775a19;
+            margin-bottom: 16px;
+        }
+
+        .glass-nav {
+            background: rgba(251, 249, 248, 0.95);
+            backdrop-filter: blur(12px);
+        }
+
+        /* Bootstrap Grid Helpers in Tailwind */
+        .container {
+            width: 100%;
+            margin-right: auto;
+            margin-left: auto;
+            padding-right: 1.5rem;
+            padding-left: 1.5rem;
+            max-width: 1320px;
+        }
+
+        .container-fluid {
+            width: 100%;
+            margin-right: auto;
+            margin-left: auto;
+            padding-right: 1.5rem;
+            padding-left: 1.5rem;
+        }
+
+        .row {
+            display: flex;
+            flex-wrap: wrap;
+            margin-right: -0.75rem;
+            margin-left: -0.75rem;
+        }
+
+        .col-12 {
+            flex: 0 0 100%;
+            max-width: 100%;
+            padding-right: 0.75rem;
+            padding-left: 0.75rem;
+        }
+
+        @media (min-width: 768px) {
+            .col-md-6 {
+                flex: 0 0 50%;
+                max-width: 50%;
+                padding-right: 0.75rem;
+                padding-left: 0.75rem;
+            }
+
+            .col-md-8 {
+                flex: 0 0 66.666667%;
+                max-width: 66.666667%;
+                padding-right: 0.75rem;
+                padding-left: 0.75rem;
+            }
+
+            .col-md-4 {
+                flex: 0 0 33.333333%;
+                max-width: 33.333333%;
+                padding-right: 0.75rem;
+                padding-left: 0.75rem;
+            }
+
+            .col-md-7 {
+                flex: 0 0 58.333333%;
+                max-width: 58.333333%;
+                padding-right: 0.75rem;
+                padding-left: 0.75rem;
+            }
+
+            .col-md-5 {
+                flex: 0 0 41.666667%;
+                max-width: 41.666667%;
+                padding-right: 0.75rem;
+                padding-left: 0.75rem;
+            }
+        }
+    </style>
+
+</head>
+
+<body class="bg-background text-on-surface selection:bg-secondary-container selection:text-on-secondary-container">
+    </head>
+
+    <body class="bg-surface text-on-surface font-body selection:bg-secondary/20">
+        <!-- TopAppBar -->
+
+        <header class="fixed top-0 w-full z-50 transition-all duration-300" id="main-nav">
+            <div class="container-fluid py-4 flex justify-between items-center">
+                <div class="flex items-center gap-4">
+                    <a href="srevices.html">
+                        <span
+                            class="material-symbols-outlined text-primary cursor-pointer active:scale-95 transition-transform"
+                            data-icon="menu">menu</span>
+                        <span class="font-display text-[24px] md:text-[32px] tracking-tighter text-primary">Clares'
+                            Hotel</span>
+                </div></a>
+                <nav class="hidden md:flex gap-8 items-center">
+                    <a class="text-[12px] font-bold tracking-widest uppercase text-on-surface/70 hover:text-primary transition-colors cursor-pointer"
+                        href="index.html">Home</a>
+
+                    <a class="text-[12px] font-bold tracking-widest uppercase text-on-surface/70 hover:text-primary transition-colors cursor-pointer"
+                        href="about.html">About</a>
+
+                    
+                    <a class="text-[12px] font-bold tracking-widest uppercase text-secondary border-b border-secondary pb-1 cursor-pointer"
+                    href="srevices.html">Service</a>
+
+                    <a class="text-[12px] font-bold tracking-widest uppercase text-on-surface/70 hover:text-primary transition-colors cursor-pointer"
+                        href="contact.html">Contact</a>
+                </nav>
+                <a href="contact.html">
+                    <button
+                        class="bg-primary text-white px-5 py-2 text-[11px] font-bold tracking-[0.2em] uppercase hover:bg-secondary transition-all duration-300 active:scale-95">
+                        BOOK NOW
+                    </button></a>
+            </div>
+        </header>
+
+
+        <!-- Hero Section (Bootstrap Fluid Style) -->
+        <section class="relative h-[90vh] md:h-screen flex items-center overflow-hidden bg-accent-navy">
+            <div class="absolute inset-0 z-0">
+                <img alt="Clares' Hotel Main Lobby" class="w-full h-full object-cover opacity-60 scale-105"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDwjaFkdKvmoTrSfronXzb1Dc7Y3YsS6lbH8-RJQ5Ki2sSs5kYFVNdXUFSAW3nvQopQxcJza4ugdLMl-uxlpUS7ZpdLe0Y7oCP-gazilCchWpUe8Q3wrGV8M669Q3iYTRLvzW476coOSfxIHjjFxVn2MED0Gp0zzgsY3Nd5e5zpsd2-s5wHWuo6ZDRj6JMm6iVlq8dzhYay4HvxPRsN8nyQnwUxWC9RodkrtFQPwyqBYvfAvQQ4-J5o9dUjo0JvaxGznILDIORCzIQ" />
+            </div>
+            <div class="container-fluid relative z-10 px-gutter">
+                <div class="row">
+                    <div class="col-12 col-md-8 mx-auto text-center">
+                        <div class="signature-line mx-auto"></div>
+                        <h1 class="font-display text-[42px] md:text-[72px] leading-[1.1] text-white mb-6">
+                            accomodation<br class="hidden md:block" />dinning services</h1>
+                        <p
+                            class="text-[16px] md:text-[20px] text-white/80 mb-10 max-w-2xl mx-auto leading-relaxed font-light">
+                            Honeymoon Packages</p>
+                        <div class="flex flex-col md:flex-row gap-4 justify-center">
+                            <button
+                                class="bg-white text-primary px-8 py-4 text-[12px] font-bold tracking-widest uppercase hover:bg-secondary hover:text-white transition-all duration-300">
+                                VIP Guest Services
+                            </button>
+                            <button
+                                class="border border-white/50 text-white px-8 py-4 text-[12px] font-bold tracking-widest uppercase hover:bg-white/10 backdrop-blur-sm transition-all duration-300">
+                                Bar & Lounge
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="absolute bottom-10 left-1/2 -translate-x-1/2 z-20 animate-bounce cursor-pointer">
+                <span class="material-symbols-outlined text-white text-3xl opacity-50"
+                    data-icon="expand_more">expand_more</span>
+            </div>
+        </section>
+        <!-- Signature Restaurant Section -->
+        <section class="bg-surface-container-low py-section-padding-mobile md:py-section-padding-desktop">
+            <div class="max-w-container-max mx-auto px-gutter">
+                <div class="text-center mb-16">
+                    <div class="signature-line mx-auto"></div>
+                    <h2 class="font-headline-md md:text-display-lg">L'Héritage Restaurant</h2>
+                    <p class="font-body-md text-on-surface-variant mt-4 max-w-2xl mx-auto">Our Michelin-starred
+                        sanctuary where seasonal ingredients meet avant-garde techniques.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+                    <!-- Menu Item 1 -->
+                    <div class="bg-surface p-8 shadow-sm hover:shadow-lg transition-all duration-500 group">
+                        <div class="flex justify-between items-baseline mb-4">
+                            <h3 class="font-headline-sm">Truffle Risotto</h3>
+                            <span class="font-headline-sm text-secondary">$48</span>
+                        </div>
+                        <p class="font-body-md text-on-surface-variant mb-6">Aged Acquerello rice, black winter truffle,
+                            36-month Parmigiano-Reggiano.</p>
+                        <div class="h-px bg-outline-variant/30 w-0 group-hover:w-full transition-all duration-700">
+                        </div>
+                    </div>
+                    <!-- Menu Item 2 -->
+                    <div class="bg-surface p-8 shadow-sm hover:shadow-lg transition-all duration-500 group">
+                        <div class="flex justify-between items-baseline mb-4">
+                            <h3 class="font-headline-sm">Wagyu A5</h3>
+                            <span class="font-headline-sm text-secondary">$120</span>
+                        </div>
+                        <p class="font-body-md text-on-surface-variant mb-6">Japanese beef, smoked bone marrow, pickled
+                            heritage carrots.</p>
+                        <div class="h-px bg-outline-variant/30 w-0 group-hover:w-full transition-all duration-700">
+                        </div>
+                    </div>
+                    <!-- Menu Item 3 -->
+                    <div class="bg-surface p-8 shadow-sm hover:shadow-lg transition-all duration-500 group">
+                        <div class="flex justify-between items-baseline mb-4">
+                            <h3 class="font-headline-sm">Gilded Cocoa</h3>
+                            <span class="font-headline-sm text-secondary">$28</span>
+                        </div>
+                        <p class="font-body-md text-on-surface-variant mb-6">Valrhona dark chocolate, raspberry coulis,
+                            24k gold leaf.</p>
+                        <div class="h-px bg-outline-variant/30 w-0 group-hover:w-full transition-all duration-700">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- The Lounge Bar Section (Asymmetric Layout) -->
+        <section class="py-section-padding-mobile md:py-section-padding-desktop">
+            <div class="max-w-container-max mx-auto px-gutter grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-7 order-2 lg:order-1 relative">
+                    <div
+                        class="perspective-slant overflow-hidden shadow-2xl bg-surface-container-low translate-x-4 lg:translate-x-12">
+                        <img alt="Chocolate dessert with raspberries"
+                            class="w-full h-[500px] object-cover hover:scale-110 transition-transform duration-1000"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjkU-fEcmoOkTMvU8Ntu9GAIU7YtZ0SxoUq0UCwdHbqHEsc71R2jxAM4MXiVF5hONe2fR6p4sIdNrO43lrwFjTlDCeRcvYKbmxgpTRdW_uA28h_YFsccV6qkGct5qVyQiBLNEa2BzIW8bFQWm3J3kjNH41Ltj_JRgg1f0qZKhgWX47dM4UrSacEBmamttTiimrKf7eQACBq5qPZclkBDD3U7_AMd5nPGaTjduqeDGace5f-qRiP4uPMyaRolOTZLEVhg5Ldw5RRy4u" />
+                    </div>
+                    <div class="absolute top-1/2 -left-8 -translate-y-1/2 hidden lg:block">
+                        <span
+                            class="font-display-lg text-[120px] text-surface-variant select-none opacity-40">Sweet</span>
+                    </div>
+                </div>
+                <div class="lg:col-span-5 order-1 lg:order-2 space-y-8 lg:pl-16">
+                    <div class="signature-line"></div>
+                    <span class="font-label-caps text-secondary uppercase">Atmospheric Soirees</span>
+                    <h2 class="font-headline-md md:text-display-lg-mobile">The Velvet Lounge</h2>
+                    <p class="font-body-lg text-on-surface-variant">
+                        Descend into an enclave of sophistication. Our master mixologists craft bespoke cocktails
+                        inspired by the hotel's storied past, complemented by delicate patisseries and rare desserts.
+                    </p>
+                    <ul class="space-y-4 font-body-md text-primary">
+                        <li class="flex items-center gap-3">
+                            <span class="material-symbols-outlined text-secondary"
+                                data-icon="local_bar">local_bar</span>
+                            Bespoke Botanical Infusions
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="material-symbols-outlined text-secondary" data-icon="piano">piano</span>
+                            Live Jazz Performance (Fri-Sat)
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="material-symbols-outlined text-secondary" data-icon="cake">cake</span>
+                            Signature Midnight Sweets
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        <!-- Reserve a Table CTA -->
+        <section
+            class="bg-tertiary-container py-section-padding-mobile md:py-section-padding-desktop relative overflow-hidden"
+            id="reservation">
+            <!-- Decorative atmospheric elements -->
+            <div class="absolute top-0 right-0 w-1/2 h-full opacity-10 pointer-events-none">
+                <svg class="w-full h-full" viewbox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M0,200 Q100,100 200,200 T400,200" fill="transparent" stroke="#775a19" stroke-width="0.5">
+                    </path>
+                    <path d="M0,220 Q100,120 200,220 T400,220" fill="transparent" stroke="#775a19" stroke-width="0.5">
+                    </path>
+                </svg>
+            </div>
+            <div class="w-full font-label-caps bg-secondary text-on-secondary px-8 py-4 hover:bg-secondary-fixed-dim transition-all tracking-widest">
+                <h2 class="font-headline-md md:text-display-lg text-on-tertiary mb-8">Secure Your Experience</h2>
+                <p class="font-body-lg text-on-tertiary-container mb-12 max-w-xl mx-auto">Join us for an unforgettable
+                    evening. Reservations are recommended for the main dining room.</p>
+                <form class="max-w-3xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="text-left">
+                        <label class="font-label-caps text-on-tertiary-container mb-2 block text-color-white">DATE</label>
+                        <input
+                            class="w-full font-label-caps bg-secondary text-on-secondary px-8 py-4 hover:bg-secondary-fixed-dim transition-all tracking-widest"
+                            type="date" />
+                    </div>
+                    <div class="text-color- white text -left">
+                        <label class="font-label-caps text-on-tertiary-container mb-2 block">GUESTS</label>
+                        <select
+                            class="w-full font-label-caps bg-secondary text-on-secondary px-8 py-4 hover:bg-secondary-fixed-dim transition-all tracking-widest">
+                            <option value="2">2 Persons</option>
+                            <option value="4">4 Persons</option>
+                            <option value="6">6+ Persons</option>
+                        </select>
+                    </div>
+                    <div class="flex items-end">
+                        <button
+                            class="w-full font-label-caps bg-secondary text-on-secondary px-8 py-4 hover:bg-secondary-fixed-dim transition-all tracking-widest">
+                            FIND A TABLE
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </section>
+        </main>
+        <!-- Footer Shell -->
+         <footer class="bg-accent-navy text-white py-16 md:py-24">
+        <div class="container">
+            <div class="row gap-y-12">
+                <div class="col-12 col-md-4">
+                    <span class="font-display text-[28px] mb-6 block">Clares' Hotel</span>
+                    <p class="text-sm text-white/60 max-w-xs leading-relaxed">Redefining high-end hospitality since
+                        1892. A member of the Distinguished Luxury Group.</p>
+                </div>
+                <div class="col-6 col-md-2">
+                    <h5 class="text-[10px] font-bold tracking-widest uppercase text-secondary mb-6">Experience</h5>
+                    <nav class="flex flex-col gap-3">
+                        <a class="text-sm text-white/50 hover:text-white transition-colors" href="#">The Rooms</a>
+                        <a class="text-sm text-white/50 hover:text-white transition-colors" href="#">Gastronomy</a>
+                        <a class="text-sm text-white/50 hover:text-white transition-colors" href="#">Wellness</a>
+                        <a class="text-sm text-white/50 hover:text-white transition-colors" href="#">Heritage</a>
+                    </nav>
+                </div>
+                <div class="col-6 col-md-2">
+                    <h5 class="text-[10px] font-bold tracking-widest uppercase text-secondary mb-6">Legal</h5>
+                    <nav class="flex flex-col gap-3">
+                        <a class="text-sm text-white/50 hover:text-white transition-colors" href="#">Contact</a>
+                        <a class="text-sm text-white/50 hover:text-white transition-colors" href="#">Privacy</a>
+                        <a class="text-sm text-white/50 hover:text-white transition-colors" href="#">Terms</a>
+                    </nav>
+                </div>
+                <div class="col-12 col-md-4">
+                    <h5 class="text-[10px] font-bold tracking-widest uppercase text-secondary mb-6">Newsletter</h5>
+                    <p class="text-sm text-white/50 mb-6">Join our circle for exclusive invitations.</p>
+                    <div class="flex border-b border-white/20 pb-2">
+                        <input
+                            class="bg-transparent border-none focus:ring-0 text-white w-full text-sm placeholder:text-white/30"
+                            placeholder="Email Address" type="email" />
+                        <button class="text-white hover:text-secondary transition-colors">
+                            <span class="material-symbols-outlined text-sm" data-icon="mail">mail</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div
+                class="mt-20 pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-[12px] text-white/30">© 2026 Clares' Hotel. All rights reserved.</p>
+                <div class="flex gap-6">
+                    <span
+                        class="material-symbols-outlined text-white/30 cursor-pointer hover:text-white transition-colors text-lg"
+                        data-icon="face_nod">face_nod</span>
+                    <span
+                        class="material-symbols-outlined text-white/30 cursor-pointer hover:text-white transition-colors text-lg"
+                        data-icon="photo_camera">photo_camera</span>
+                    <span
+                        class="material-symbols-outlined text-white/30 cursor-pointer hover:text-white transition-colors text-lg"
+                        data-icon="alternate_email">alternate_email</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+        <!-- <script>
+            // Micro-interactions for floating labels or header effects
+            window.addEventListener('scroll', () => {
+                const header = document.querySelector('header');
+                if (window.scrollY > 50) {
+                    header.classList.add('py-2');
+                    header.classList.remove('py-4');
+                } else {
+                    header.classList.add('py-4');
+                    header.classList.remove('py-2');
+                }
+            });
+
+            // Simple smooth appearance on scroll
+            const observerOptions = {
+                threshold: 0.1
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('opacity-100', 'translate-y-0');
+                        entry.target.classList.remove('opacity-0', 'translate-y-8');
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('section').forEach(section => {
+                section.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-8');
+                observer.observe(section);
+            });
+        </script> -->
+        <script>
+            // Scroll interaction for the navigation bar
+            window.addEventListener('scroll', () => {
+                const nav = document.getElementById('main-nav');
+                if (window.scrollY > 50) {
+                    nav.classList.add('py-2', 'glass-nav', 'shadow-sm');
+                    nav.classList.remove('py-4');
+                } else {
+                    nav.classList.remove('py-2', 'glass-nav', 'shadow-sm');
+                    nav.classList.add('py-4');
+                }
+            });
+
+            // Simple smooth scroll reveal effect
+            const observerOptions = { threshold: 0.1 } 
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('opacity-100', 'translate-y-0');
+                        entry.target.classList.remove('opacity-0', 'translate-y-8');
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('section > div').forEach(section => {
+                section.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-8');
+                observer.observe(section);
+            });
+        </script>
+    </body>
+
+</html>

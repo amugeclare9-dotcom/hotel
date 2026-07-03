@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Clares' Hotel | Modern Luxury Hospitality</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary": "#000000",
+                        "secondary": "#775a19", // Gold
+                        "accent-navy": "#0d1c32", // Deep Navy
+                        "surface": "#fbf9f8", // Ivory/Off-white
+                        "on-surface": "#1b1c1c",
+                        "outline-variant": "#c5c6cd",
+                        "surface-container": "#efeded",
+                        "tertiary-container": "#1b1c19"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "section-padding-desktop": "120px",
+                        "base": "8px",
+                        "section-padding-mobile": "64px",
+                        "gutter": "24px",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "body": ["Manrope", "sans-serif"],
+                        "display": ["Playfair Display", "serif"]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .signature-line {
+            width: 40px;
+            height: 1px;
+            background-color: #775a19;
+            margin-bottom: 16px;
+        }
+
+        .glass-nav {
+            background: rgba(251, 249, 248, 0.95);
+            backdrop-filter: blur(12px);
+        }
+
+        /* Bootstrap Grid Helpers in Tailwind */
+        .container {
+            width: 100%;
+            margin-right: auto;
+            margin-left: auto;
+            padding-right: 1.5rem;
+            padding-left: 1.5rem;
+            max-width: 1320px;
+        }
+
+        .container-fluid {
+            width: 100%;
+            margin-right: auto;
+            margin-left: auto;
+            padding-right: 1.5rem;
+            padding-left: 1.5rem;
+        }
+
+        .row {
+            display: flex;
+            flex-wrap: wrap;
+            margin-right: -0.75rem;
+            margin-left: -0.75rem;
+        }
+
+        .col-12 {
+            flex: 0 0 100%;
+            max-width: 100%;
+            padding-right: 0.75rem;
+            padding-left: 0.75rem;
+        }
+
+        @media (min-width: 768px) {
+            .col-md-6 {
+                flex: 0 0 50%;
+                max-width: 50%;
+                padding-right: 0.75rem;
+                padding-left: 0.75rem;
+            }
+
+            .col-md-8 {
+                flex: 0 0 66.666667%;
+                max-width: 66.666667%;
+                padding-right: 0.75rem;
+                padding-left: 0.75rem;
+            }
+
+            .col-md-4 {
+                flex: 0 0 33.333333%;
+                max-width: 33.333333%;
+                padding-right: 0.75rem;
+                padding-left: 0.75rem;
+            }
+
+            .col-md-7 {
+                flex: 0 0 58.333333%;
+                max-width: 58.333333%;
+                padding-right: 0.75rem;
+                padding-left: 0.75rem;
+            }
+
+            .col-md-5 {
+                flex: 0 0 41.666667%;
+                max-width: 41.666667%;
+                padding-right: 0.75rem;
+                padding-left: 0.75rem;
+            }
+        }
+       .object-fit-cover {
+    object-fit: cover;
+}
+
+@media (min-width: 992px) {
+    .row.align-items-stretch > div {
+        display: flex;
+    }
+
+    .row.align-items-stretch > div > div {
+        width: 100%;
+    }
+} 
+    </style>
+</head>
+
+<body class="bg-surface text-on-surface font-body-md selection:bg-secondary/20 overflow-x-hidden">
+    <!-- TopAppBar -->
+    <header class="fixed top-0 w-full z-50 transition-all duration-300" id="main-nav">
+        <div class="container-fluid py-4 flex justify-between items-center">
+            <div class="flex items-center gap-4">
+                <a href="srevices.html">
+                    <span
+                        class="material-symbols-outlined text-primary cursor-pointer active:scale-95 transition-transform"
+                        data-icon="menu">menu</span>
+                    <span class="font-display text-[24px] md:text-[32px] tracking-tighter text-primary">Clares'
+                        Hotel</span>
+            </div></a>
+            <nav class="hidden md:flex gap-8 items-center">
+                <a class="text-[12px] font-bold tracking-widest uppercase text-on-surface/70 hover:text-primary transition-colors cursor-pointer"
+                    href="index.html">Home</a>
+
+                <a class="text-[12px] font-bold tracking-widest uppercase text-on-surface/70 hover:text-primary transition-colors cursor-pointer"
+                    href="about.html">About</a>
+
+                <a class="text-[12px] font-bold tracking-widest uppercase text-on-surface/70 hover:text-primary transition-colors cursor-pointer"
+                    href="srevices.html">Service</a>
+                <a class="text-[12px] font-bold tracking-widest uppercase text-secondary border-b border-secondary pb-1 cursor-pointer"
+                    href="contact.html">Contact</a>
+            </nav>
+            <a href="contact.html">
+                <button
+                    class="bg-primary text-white px-5 py-2 text-[11px] font-bold tracking-[0.2em] uppercase hover:bg-secondary transition-all duration-300 active:scale-95">
+                    BOOK NOW
+                </button>
+        </div>
+    </header>
+    <main class="pt-32">
+        <!-- Hero Section -->
+        <section class="px-gutter max-w-container-max mx-auto mb-section-padding-mobile md:mb-section-padding-desktop">
+            <div class="signature-line"></div>
+            <h1 class="font-display text-[40px] md:text-[60px] tracking-tighter text-primary">Concierge &amp;
+                Inquiries</h1>
+            <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+                Experience the height of luxury. Whether you are planning a celebratory stay, a private dinner, or a
+                restorative escape, our dedicated team is at your service.
+            </p>
+        </section>
+        <!-- Main Content: Booking & Map -->
+        <section
+            class="px-gutter max-w-container-max mx-auto grid grid-cols-1 lg:grid-cols-12 gap-16 mb-section-padding-mobile md:mb-section-padding-desktop">
+            <!-- Contact Info & Map Column -->
+            <div class="lg:col-span-5 space-y-12">
+                <div class="space-y-8">
+                    <div>
+                        <p class="font-display text-[40px] md:text-[60px] tracking-tighter text-primar">LOCATION</p>
+                        <h3 class="font-headline-sm text-headline-sm mb-2">Mayfair, London</h3>
+                        <p class="text-on-surface-variant">12-14 Berkeley Square<br />London W1J 6DA, United Kingdom</p>
+                    </div>
+                    <div>
+                        <p class="font-label-caps text-label-caps text-secondary mb-2">RESERVATIONS</p>
+                        <p class="text-on-surface-variant">+44 (0) 20 7123 4567</p>
+                        <p class="text-on-surface-variant">reservations@clares-hotel.com</p>
+                    </div>
+                    <div>
+                        <p class="font-label-caps text-label-caps text-secondary mb-2">SOCIAL</p>
+                        <div class="flex gap-4 mt-2">
+                            <a class="text-on-surface-variant hover:text-secondary transition-colors" href="#"><span
+                                    class="material-symbols-outlined" data-icon="share">share</span></a>
+                            <a class="text-on-surface-variant hover:text-secondary transition-colors" href="#"><span
+                                    class="material-symbols-outlined" data-icon="camera">camera</span></a>
+                            <a class="text-on-surface-variant hover:text-secondary transition-colors" href="#"><span
+                                    class="material-symbols-outlined" data-icon="public">public</span></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Interactive Map Placeholder -->
+      <section class="py-5">
+    <div class="container">
+        <div class="row gap-8 align-items-stretch">
+
+            <!-- Map Column -->
+            <div class="col-lg-6">
+                <div class="position-relative overflow-hidden shadow h-100">
+
+                    <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQkkIOkQxRa-V9det5WgtaMQoCu2VfDonk84JBHE9Ysrn1ELph03VxfvYU3AfUKVKhe9llkJyaEiirVsd2_7Wf3xvOp2bUNRxMdcZeB-iPnUb47xmrRmRdmzOYBy_pQF1sUpkwwoc77snEsrrU6XA3U5dOeKi2B6npmaTrvXB65eYerXc_NxcagJuUlV93oxl4GiWlUWoanhTvAC83oHuF7VxYv5_bSTV3PjKv8LfJWnoU9EzUQA5EIST27PIWfsQB32ao1Fd_PnVs"
+                        alt="Location Map"
+                        class="img-fluid w-100 h-100 object-fit-cover">
+
+                    <div class="position-absolute top-50 start-50 translate-middle">
+                        <div class="bg-white p-3 shadow d-flex align-items-center gap-2">
+                            <i class="bi bi-geo-alt-fill text-warning"></i>
+                            <span class="fw-semibold small">
+                                VIEW ON GOOGLE MAPS
+                            </span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Booking Inquiry Form Column -->
+            <div class="col-lg-6">
+                <div class="bg-white p-4 p-md-5 shadow h-100 gap-8">
+
+                    <h2 class="mb-4">Make an Inquiry</h2>
+
+                    <form action="#" method="POST">
+
+                        <div class="row g-3 mb-3">
+                            <div class="col-md-6">
+                                <label for="first_name" class="form-label">
+                                    First Name
+                                </label>
+                                <input type="text" class="form-control"
+                                    id="first_name" placeholder="Alexander">
+                            </div>
+
+                            <div class="col-md-6">
+                                <label for="last_name" class="form-label">
+                                    Last Name
+                                </label>
+                                <input type="text" class="form-control"
+                                    id="last_name" placeholder="Claremont">
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="email" class="form-label">
+                                Email Address
+                            </label>
+                            <input type="email" class="form-control"
+                                id="email" placeholder="alexander@domain.com">
+                        </div>
+
+                        <div class="row g-5 mb-3">
+                            <div class="col-md-6">
+                                <label for="arrival" class="form-label">
+                                    Arrival Date
+                                </label>
+                                <input type="date" class="form-control"
+                                    id="arrival">
+                            </div>
+
+                            <div class="col-md-6">
+                                <label for="guests" class="form-label">
+                                    Guests
+                                </label>
+                                <select class="form-select" id="guests">
+                                    <option>1 Guest</option>
+                                    <option selected>2 Guests</option>
+                                    <option>3 Guests</option>
+                                    <option>4+ Guests</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="mb-4">
+                            <label for="message" class="form-label">
+                                Special Requirements
+                            </label>
+                            <textarea class="form-control"
+                                id="message"
+                                rows="4"
+                                placeholder="Let us know about dietary restrictions, pillow preferences, or special occasions..."></textarea>
+                        </div>
+
+                        <button type="submit"
+                            class="btn btn-dark w-100 py-3">
+                            SEND ENQUIRY
+                        </button>
+
+                        <p class="text-center small text-muted mt-3 mb-0">
+                            Our concierge team typically responds within two hours.
+                        </p>
+
+                    </form>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+        <!-- Lifestyle Image Section -->
+        <section
+            class="w-full h-[600px] relative overflow-hidden mb-section-padding-mobile md:mb-section-padding-desktop">
+            <div class="absolute inset-0 bg-cover bg-center"
+                data-alt="A cinematic, shallow depth-of-field photograph of a luxury hotel lobby at dusk. In the foreground, a polished marble counter reflects the warm, golden glow of amber pendant lighting. Soft linen textures and a vase of fresh white calla lilies create a serene, exclusive atmosphere. The color palette is rich with deep navies, warm golds, and soft cream tones, embodying the modern classic brand identity."
+                style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuALtdSHuirKGUPwMmT3SDDBk99XHZU4n5yNZxEaTJiGu4NosyTO66AGY76mMOQW36twr2KiOwDH9fjnpHBu_nXzlqT94CyrtIs5m9Vllf1JXhx1CyXkLUoLDNHGFbu2ZBY6sOQmow3B8PqHHjG9GC_ixuGRvus7lnRgssnVqIzZMr7MeAZ3sYD6xySulgfwq6JrfZoayQYY2skg2ToASTD53G4X9qec6syJDQPyTsXtbfEWDA9ULJG9bwQrFiWr4JhTpxdlxVwNnomi')">
+            </div>
+            <div class="absolute inset-0 bg-primary/20"></div>
+            <div class="relative h-full flex items-center justify-center text-center px-gutter">
+                <div class="max-w-2xl bg-surface/80 backdrop-blur-lg p-12 shadow-xl">
+                    <h2 class="font-headline-md text-headline-md mb-6">A New Standard of Living</h2>
+                    <p class="font-body-md text-body-md text-on-surface-variant mb-8">
+                        From the moment you arrive, every detail is curated to reflect your preferences. Discover the
+                        quintessential London residence.
+                    </p>
+                    <button
+                        class="border border-secondary text-secondary px-10 py-3 font-label-caps text-label-caps tracking-widest btn-ghost-gold transition-all duration-300">
+                        EXPLORE THE ROOMS
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-accent-navy text-white py-16 md:py-24">
+        <div class="container">
+            <div class="row gap-y-12">
+                <div class="col-12 col-md-4">
+                    <span class="font-display text-[28px] mb-6 block">Clares' Hotel</span>
+                    <p class="text-sm text-white/60 max-w-xs leading-relaxed">Redefining high-end hospitality since
+                        1892. A member of the Distinguished Luxury Group.</p>
+                </div>
+                <div class="col-6 col-md-2">
+                    <h5 class="text-[10px] font-bold tracking-widest uppercase text-secondary mb-6">Experience</h5>
+                    <nav class="flex flex-col gap-3">
+                        <a class="text-sm text-white/50 hover:text-white transition-colors" href="#">The Rooms</a>
+                        <a class="text-sm text-white/50 hover:text-white transition-colors" href="#">Gastronomy</a>
+                        <a class="text-sm text-white/50 hover:text-white transition-colors" href="#">Wellness</a>
+                        <a class="text-sm text-white/50 hover:text-white transition-colors" href="#">Heritage</a>
+                    </nav>
+                </div>
+                <div class="col-6 col-md-2">
+                    <h5 class="text-[10px] font-bold tracking-widest uppercase text-secondary mb-6">Legal</h5>
+                    <nav class="flex flex-col gap-3">
+                        <a class="text-sm text-white/50 hover:text-white transition-colors" href="#">Contact</a>
+                        <a class="text-sm text-white/50 hover:text-white transition-colors" href="#">Privacy</a>
+                        <a class="text-sm text-white/50 hover:text-white transition-colors" href="#">Terms</a>
+                    </nav>
+                </div>
+                <div class="col-12 col-md-4">
+                    <h5 class="text-[10px] font-bold tracking-widest uppercase text-secondary mb-6">Newsletter</h5>
+                    <p class="text-sm text-white/50 mb-6">Join our circle for exclusive invitations.</p>
+                    <div class="flex border-b border-white/20 pb-2">
+                        <input
+                            class="bg-transparent border-none focus:ring-0 text-white w-full text-sm placeholder:text-white/30"
+                            placeholder="Email Address" type="email" />
+                        <button class="text-white hover:text-secondary transition-colors">
+                            <span class="material-symbols-outlined text-sm" data-icon="mail">mail</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div
+                class="mt-20 pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-[12px] text-white/30">© 2026 Clares' Hotel. All rights reserved.</p>
+                <div class="flex gap-6">
+                    <span
+                        class="material-symbols-outlined text-white/30 cursor-pointer hover:text-white transition-colors text-lg"
+                        data-icon="face_nod">face_nod</span>
+                    <span
+                        class="material-symbols-outlined text-white/30 cursor-pointer hover:text-white transition-colors text-lg"
+                        data-icon="photo_camera">photo_camera</span>
+                    <span
+                        class="material-symbols-outlined text-white/30 cursor-pointer hover:text-white transition-colors text-lg"
+                        data-icon="alternate_email">alternate_email</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Micro-interactions for floating labels or header effects
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('py-2');
+                header.classList.remove('py-4');
+            } else {
+                header.classList.add('py-4');
+                header.classList.remove('py-2');
+            }
+        });
+
+        // Simple smooth appearance on scroll
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-8');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            section.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-8');
+            observer.observe(section);
+        });
+    </script>
+    <!-- <script>
+        // Scroll interaction for the navigation bar
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('main-nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('py-2', 'glass-nav', 'shadow-sm');
+                nav.classList.remove('py-4');
+            } else {
+                nav.classList.remove('py-2', 'glass-nav', 'shadow-sm');
+                nav.classList.add('py-4');
+            }
+        });
+
+        // Simple smooth scroll reveal effect
+        const observerOptions = { threshold: 0.1 }
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-8');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section > div').forEach(section => {
+            section.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-8');
+            observer.observe(section);
+        });
+    </script> -->
+</body>
+
+</html>
